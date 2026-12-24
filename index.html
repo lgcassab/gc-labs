@@ -14,7 +14,7 @@
 @media (prefers-color-scheme:dark){:root{--page:#0e1320;--side:#151c2b;--ink:#e3e8f1;--soft:#a2acbe;--rule:#283247;--accent:#8fa9ff}}
 *{box-sizing:border-box}
 html{scroll-padding-top:1.5rem}
-body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.75 Literata,Georgia,serif;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1rem/1.7 Literata,Georgia,serif;-webkit-text-size-adjust:100%}
 a{color:var(--accent);text-underline-offset:.18em}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 /* Um idioma por vez: o idioma do link (#pt, #en, #support...) ou português sem âncora. Sem :has(), mostra os três. */
@@ -25,29 +25,29 @@ a{color:var(--accent);text-underline-offset:.18em}
 .lang{display:grid;grid-template-columns:17rem minmax(0,1fr);min-height:100vh}
 aside{background:var(--side);padding:2.5rem 1.75rem;border-right:1px solid var(--rule)}
 .aside-inner{position:sticky;top:2.5rem}
-.brand{display:block;color:var(--accent);font-weight:700;font-size:1.625rem;letter-spacing:-.01em;line-height:1;margin-bottom:2rem}
+.brand{display:block;color:var(--accent);font-weight:700;font-size:1.375rem;letter-spacing:-.01em;line-height:1;margin-bottom:1.75rem}
 .langs,.toc{margin:0;padding:0;list-style:none}
-.langs{display:flex;gap:1rem;padding-bottom:1.25rem;margin-bottom:1.25rem;border-bottom:1px solid var(--rule);font-size:.9375rem}
+.langs{display:flex;gap:1rem;padding-bottom:1.25rem;margin-bottom:1.25rem;border-bottom:1px solid var(--rule);font-size:.875rem}
 .langs a{color:var(--soft);text-decoration:none}
 .langs a:hover{color:var(--ink)}
 .langs a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline 2px var(--accent);text-underline-offset:.35em}
-.toc{font-size:.9375rem;line-height:1.45}
+.toc{font-size:.875rem;line-height:1.45}
 .toc li{margin:.55rem 0}
 .toc a{color:var(--ink);text-decoration:none}
 .toc a:hover{text-decoration:underline}
-.content{padding:4.5rem clamp(1.25rem,6vw,5rem) 5rem;max-width:48rem}
-h1{color:var(--accent);font-size:clamp(2.5rem,6vw,3.5rem);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0 0 1.5rem}
-.statement{font-size:clamp(1.375rem,3.2vw,1.875rem);line-height:1.35;margin:0 0 1rem;max-width:22em}
-.scope{color:var(--soft);margin:0 0 3rem}
+.content{padding:3.5rem clamp(1.25rem,6vw,5rem) 4rem;max-width:46rem}
+h1{color:var(--accent);font-size:clamp(2rem,4.5vw,2.625rem);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0 0 1.5rem}
+.statement{font-size:clamp(1.125rem,2.2vw,1.3125rem);line-height:1.45;margin:0 0 .75rem;max-width:30em}
+.scope{color:var(--soft);margin:0 0 2.5rem}
 section{padding-top:1.75rem;margin-top:1.75rem;border-top:1px solid var(--rule)}
-h2{font-size:1.375rem;font-weight:650;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.1875rem;font-weight:650;line-height:1.25;margin:0 0 .5rem}
 p,li{max-width:34em}
 ul{padding-left:1.1em;margin:.5rem 0}
 li{margin:.45rem 0}
 li b{font-weight:650}
-.support{background:var(--side);border:0;border-radius:.75rem;padding:1.75rem 1.75rem 2rem;margin-top:3rem}
+.support{background:var(--side);border:0;border-radius:.75rem;padding:1.5rem 1.5rem 1.75rem;margin-top:2.5rem}
 .support p{margin:0 0 .25rem}
-.support a{font-size:clamp(1.25rem,3.5vw,1.625rem);font-weight:600;overflow-wrap:anywhere}
+.support a{overflow-wrap:anywhere}
 @media (max-width:52rem){
   .lang{display:block;min-height:0}
   aside{padding:1.25rem;border-right:0;border-bottom:1px solid var(--rule)}
