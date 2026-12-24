@@ -5,117 +5,261 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidade · Privacy Policy · Política de privacidad — GC-Labs</title>
 <meta name="description" content="Política de privacidade dos apps da GC-Labs. Os apps não coletam dados pessoais.">
+<meta name="theme-color" content="#eff2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151c2b" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  :root { color-scheme: light dark; --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7; --link:#0066cc; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111113; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --link:#4da3ff; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
-  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
-  h2 { font-size:1.4rem; margin:48px 0 8px; padding-top:24px; border-top:1px solid var(--line); }
-  h3 { font-size:1.05rem; margin:24px 0 4px; }
-  p, li { margin:6px 0; }
-  ul { padding-left:1.2em; }
-  nav { margin:12px 0 0; color:var(--muted); }
-  a { color:var(--link); }
+@font-face{font-family:"Literata";src:url(fonts/literata.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{color-scheme:light dark;--page:#fff;--side:#eff2f7;--ink:#172033;--soft:#535e72;--rule:#d7dde7;--accent:#2445b5}
+@media (prefers-color-scheme:dark){:root{--page:#0e1320;--side:#151c2b;--ink:#e3e8f1;--soft:#a2acbe;--rule:#283247;--accent:#8fa9ff}}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.5rem}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.75 Literata,Georgia,serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* Um idioma por vez: o idioma do link (#pt, #en, #support...) ou português sem âncora. Sem :has(), mostra os três. */
+@supports selector(:has(*)){
+  main:has(:target) .lang:not(:target):not(:has(:target)),
+  main:not(:has(:target)) .lang:not(#pt){display:none}
+}
+.lang{display:grid;grid-template-columns:17rem minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);padding:2.5rem 1.75rem;border-right:1px solid var(--rule)}
+.aside-inner{position:sticky;top:2.5rem}
+.brand{display:block;color:var(--accent);font-weight:700;font-size:1.625rem;letter-spacing:-.01em;line-height:1;margin-bottom:2rem}
+.langs,.toc{margin:0;padding:0;list-style:none}
+.langs{display:flex;gap:1rem;padding-bottom:1.25rem;margin-bottom:1.25rem;border-bottom:1px solid var(--rule);font-size:.9375rem}
+.langs a{color:var(--soft);text-decoration:none}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline 2px var(--accent);text-underline-offset:.35em}
+.toc{font-size:.9375rem;line-height:1.45}
+.toc li{margin:.55rem 0}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.content{padding:4.5rem clamp(1.25rem,6vw,5rem) 5rem;max-width:48rem}
+h1{color:var(--accent);font-size:clamp(2.5rem,6vw,3.5rem);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0 0 1.5rem}
+.statement{font-size:clamp(1.375rem,3.2vw,1.875rem);line-height:1.35;margin:0 0 1rem;max-width:22em}
+.scope{color:var(--soft);margin:0 0 3rem}
+section{padding-top:1.75rem;margin-top:1.75rem;border-top:1px solid var(--rule)}
+h2{font-size:1.375rem;font-weight:650;line-height:1.25;margin:0 0 .5rem}
+p,li{max-width:34em}
+ul{padding-left:1.1em;margin:.5rem 0}
+li{margin:.45rem 0}
+li b{font-weight:650}
+.support{background:var(--side);border:0;border-radius:.75rem;padding:1.75rem 1.75rem 2rem;margin-top:3rem}
+.support p{margin:0 0 .25rem}
+.support a{font-size:clamp(1.25rem,3.5vw,1.625rem);font-weight:600;overflow-wrap:anywhere}
+@media (max-width:52rem){
+  .lang{display:block;min-height:0}
+  aside{padding:1.25rem;border-right:0;border-bottom:1px solid var(--rule)}
+  .aside-inner{position:static;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem}
+  .brand{margin:0}
+  .langs{padding:0;margin:0;border:0}
+  .toc{display:none}
+  .content{padding-top:2.5rem;padding-bottom:3rem}
+}
 </style>
 </head>
 <body>
 <main>
-<h1>GC-Labs</h1>
-<nav><a href="#pt">Português</a> · <a href="#en">English</a> · <a href="#es">Español</a> · <a href="#suporte">Suporte</a> · <a href="#support">Support</a> · <a href="#soporte">Soporte</a></nav>
 
-<section id="pt" lang="pt-BR">
-<h2>Política de privacidade</h2>
-<p>Esta política vale para todos os apps publicados pela GC-Labs no Google Play e na App Store.</p>
+<article class="lang" id="pt" lang="pt-BR">
+<aside><div class="aside-inner">
+  <span class="brand">GC-Labs</span>
+  <nav aria-label="Idioma"><ul class="langs">
+    <li><a href="#pt" hreflang="pt-BR" lang="pt-BR" aria-current="true">Português</a></li>
+    <li><a href="#en" hreflang="en" lang="en">English</a></li>
+    <li><a href="#es" hreflang="es" lang="es">Español</a></li>
+  </ul></nav>
+  <nav aria-label="Seções"><ul class="toc">
+    <li><a href="#pt-coleta">Dados que coletamos</a></li>
+    <li><a href="#pt-aparelho">Dados no seu aparelho</a></li>
+    <li><a href="#pt-servicos">Serviços do Google e da Apple</a></li>
+    <li><a href="#pt-permissoes">Permissões</a></li>
+    <li><a href="#pt-criancas">Crianças</a></li>
+    <li><a href="#pt-mudancas">Mudanças nesta política</a></li>
+    <li><a href="#suporte">Suporte e contato</a></li>
+  </ul></nav>
+</div></aside>
+<div class="content">
+<h1>Política de privacidade</h1>
+<p class="statement">Os apps da GC-Labs não coletam nenhum dado. Seu progresso e suas preferências ficam no seu aparelho.</p>
+<p class="scope">Esta política vale para todos os apps publicados pela GC-Labs no Google Play e na App Store.</p>
 
-<h3>Dados que coletamos</h3>
+<section id="pt-coleta">
+<h2>Dados que coletamos</h2>
 <p>Nenhum. Os apps não pedem cadastro, não exibem anúncios, não usam ferramentas de análise e não enviam dados seus pela internet.</p>
+</section>
 
-<h3>Dados guardados no seu aparelho</h3>
+<section id="pt-aparelho">
+<h2>Dados guardados no seu aparelho</h2>
 <p>Progresso, partidas, favoritos e preferências ficam só no seu aparelho, e nós não temos acesso a eles. Ao apagar o app, esses dados são apagados.</p>
+</section>
 
-<h3>Serviços do Google e da Apple</h3>
+<section id="pt-servicos">
+<h2>Serviços do Google e da Apple</h2>
 <p>Alguns recursos do sistema do seu aparelho podem envolver o Google ou a Apple. Eles são operados por essas empresas, conforme as políticas de privacidade delas, e nada é enviado para nós.</p>
 <ul>
-<li>Backup: se estiver ativado nas configurações do aparelho, o Android pode guardar os dados do app na sua conta Google, e o iPhone, no iCloud.</li>
-<li>Compras: quando um app ou item é pago, o pagamento é processado pelo Google Play ou pela App Store. Nós não recebemos os dados do seu cartão.</li>
-<li>Placares e avaliações: alguns jogos podem usar o Game Center para placares, e alguns apps podem mostrar o pedido de avaliação da loja.</li>
+<li><b>Backup.</b> Se estiver ativado nas configurações do aparelho, o Android pode guardar os dados do app na sua conta Google, e o iPhone, no iCloud.</li>
+<li><b>Compras.</b> Quando um app ou item é pago, o pagamento é processado pelo Google Play ou pela App Store. Nós não recebemos os dados do seu cartão.</li>
+<li><b>Placares e avaliações.</b> Alguns jogos podem usar o Game Center para placares, e alguns apps podem mostrar o pedido de avaliação da loja.</li>
 </ul>
-
-<h3>Permissões</h3>
-<p>Nenhum app pede acesso a câmera, microfone, fotos, contatos ou localização. Alguns jogos usam a vibração do aparelho. Alguns apps podem abrir a tela do sistema para você adicionar um evento à sua agenda; o evento só é salvo se você confirmar e fica na sua agenda.</p>
-
-<h3>Crianças</h3>
-<p>Os apps não coletam dados de ninguém, inclusive de crianças.</p>
-
-<h3>Mudanças</h3>
-<p>Se esta política mudar, a nova versão será publicada nesta página.</p>
-
-<h3 id="suporte">Suporte e contato</h3>
-<p>Dúvidas, problemas ou sugestões sobre qualquer app: <a href="mailto:gustavo.cassab@icloud.com">gustavo.cassab@icloud.com</a></p>
 </section>
 
-<section id="en" lang="en">
-<h2>Privacy Policy</h2>
-<p>This policy applies to all apps published by GC-Labs on Google Play and the App Store.</p>
+<section id="pt-permissoes">
+<h2>Permissões</h2>
+<p>Nenhum app pede acesso a câmera, microfone, fotos, contatos ou localização. Alguns jogos usam a vibração do aparelho. Alguns apps podem abrir a tela do sistema para você adicionar um evento à sua agenda; o evento só é salvo se você confirmar e fica na sua agenda.</p>
+</section>
 
-<h3>Data we collect</h3>
+<section id="pt-criancas">
+<h2>Crianças</h2>
+<p>Os apps não coletam dados de ninguém, inclusive de crianças.</p>
+</section>
+
+<section id="pt-mudancas">
+<h2>Mudanças nesta política</h2>
+<p>Se esta política mudar, a nova versão será publicada nesta página.</p>
+</section>
+
+<section class="support" id="suporte">
+<h2>Suporte e contato</h2>
+<p>Dúvidas, problemas ou sugestões sobre qualquer app da GC-Labs:</p>
+<a href="mailto:gustavo.cassab@icloud.com">gustavo.cassab@icloud.com</a>
+</section>
+</div>
+</article>
+
+<article class="lang" id="en" lang="en">
+<aside><div class="aside-inner">
+  <span class="brand">GC-Labs</span>
+  <nav aria-label="Language"><ul class="langs">
+    <li><a href="#pt" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+    <li><a href="#en" hreflang="en" lang="en" aria-current="true">English</a></li>
+    <li><a href="#es" hreflang="es" lang="es">Español</a></li>
+  </ul></nav>
+  <nav aria-label="Sections"><ul class="toc">
+    <li><a href="#en-collect">Data we collect</a></li>
+    <li><a href="#en-device">Data on your device</a></li>
+    <li><a href="#en-services">Google and Apple services</a></li>
+    <li><a href="#en-permissions">Permissions</a></li>
+    <li><a href="#en-children">Children</a></li>
+    <li><a href="#en-changes">Changes to this policy</a></li>
+    <li><a href="#support">Support and contact</a></li>
+  </ul></nav>
+</div></aside>
+<div class="content">
+<h1>Privacy Policy</h1>
+<p class="statement">GC-Labs apps don't collect any data. Your progress and preferences stay on your device.</p>
+<p class="scope">This policy applies to all apps published by GC-Labs on Google Play and the App Store.</p>
+
+<section id="en-collect">
+<h2>Data we collect</h2>
 <p>None. The apps don't ask you to sign up, don't show ads, don't use analytics tools and don't send your data over the internet.</p>
+</section>
 
-<h3>Data stored on your device</h3>
+<section id="en-device">
+<h2>Data stored on your device</h2>
 <p>Progress, games, favorites and preferences stay on your device only, and we have no access to them. Deleting the app deletes this data.</p>
+</section>
 
-<h3>Google and Apple services</h3>
+<section id="en-services">
+<h2>Google and Apple services</h2>
 <p>Some features of your device's system may involve Google or Apple. They are run by those companies under their privacy policies, and nothing is sent to us.</p>
 <ul>
-<li>Backup: if it's turned on in your device settings, Android may save the app's data to your Google Account, and iPhone to iCloud.</li>
-<li>Purchases: when an app or item is paid, the payment is processed by Google Play or the App Store. We don't receive your card details.</li>
-<li>Leaderboards and ratings: some games may use Game Center for leaderboards, and some apps may show the store's rating prompt.</li>
+<li><b>Backup.</b> If it's turned on in your device settings, Android may save the app's data to your Google Account, and iPhone to iCloud.</li>
+<li><b>Purchases.</b> When an app or item is paid, the payment is processed by Google Play or the App Store. We don't receive your card details.</li>
+<li><b>Leaderboards and ratings.</b> Some games may use Game Center for leaderboards, and some apps may show the store's rating prompt.</li>
 </ul>
-
-<h3>Permissions</h3>
-<p>No app asks for access to your camera, microphone, photos, contacts or location. Some games use the device's vibration. Some apps can open the system screen for you to add an event to your calendar; the event is saved only if you confirm and stays in your calendar.</p>
-
-<h3>Children</h3>
-<p>The apps don't collect data from anyone, including children.</p>
-
-<h3>Changes</h3>
-<p>If this policy changes, the new version will be posted on this page.</p>
-
-<h3 id="support">Support and contact</h3>
-<p>Questions, problems or suggestions about any app: <a href="mailto:gustavo.cassab@icloud.com">gustavo.cassab@icloud.com</a></p>
 </section>
 
-<section id="es" lang="es">
-<h2>Política de privacidad</h2>
-<p>Esta política se aplica a todas las apps publicadas por GC-Labs en Google Play y App Store.</p>
+<section id="en-permissions">
+<h2>Permissions</h2>
+<p>No app asks for access to your camera, microphone, photos, contacts or location. Some games use the device's vibration. Some apps can open the system screen for you to add an event to your calendar; the event is saved only if you confirm and stays in your calendar.</p>
+</section>
 
-<h3>Datos que recopilamos</h3>
+<section id="en-children">
+<h2>Children</h2>
+<p>The apps don't collect data from anyone, including children.</p>
+</section>
+
+<section id="en-changes">
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page.</p>
+</section>
+
+<section class="support" id="support">
+<h2>Support and contact</h2>
+<p>Questions, problems or suggestions about any GC-Labs app:</p>
+<a href="mailto:gustavo.cassab@icloud.com">gustavo.cassab@icloud.com</a>
+</section>
+</div>
+</article>
+
+<article class="lang" id="es" lang="es">
+<aside><div class="aside-inner">
+  <span class="brand">GC-Labs</span>
+  <nav aria-label="Idioma"><ul class="langs">
+    <li><a href="#pt" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+    <li><a href="#en" hreflang="en" lang="en">English</a></li>
+    <li><a href="#es" hreflang="es" lang="es" aria-current="true">Español</a></li>
+  </ul></nav>
+  <nav aria-label="Secciones"><ul class="toc">
+    <li><a href="#es-datos">Datos que recopilamos</a></li>
+    <li><a href="#es-dispositivo">Datos en tu dispositivo</a></li>
+    <li><a href="#es-servicios">Servicios de Google y Apple</a></li>
+    <li><a href="#es-permisos">Permisos</a></li>
+    <li><a href="#es-ninos">Niños</a></li>
+    <li><a href="#es-cambios">Cambios en esta política</a></li>
+    <li><a href="#soporte">Soporte y contacto</a></li>
+  </ul></nav>
+</div></aside>
+<div class="content">
+<h1>Política de privacidad</h1>
+<p class="statement">Las apps de GC-Labs no recopilan ningún dato. Tu progreso y tus preferencias se quedan en tu dispositivo.</p>
+<p class="scope">Esta política se aplica a todas las apps publicadas por GC-Labs en Google Play y App Store.</p>
+
+<section id="es-datos">
+<h2>Datos que recopilamos</h2>
 <p>Ninguno. Las apps no piden registro, no muestran anuncios, no usan herramientas de análisis y no envían tus datos por internet.</p>
+</section>
 
-<h3>Datos guardados en tu dispositivo</h3>
+<section id="es-dispositivo">
+<h2>Datos guardados en tu dispositivo</h2>
 <p>El progreso, las partidas, los favoritos y las preferencias se quedan solo en tu dispositivo, y no tenemos acceso a ellos. Al borrar la app, esos datos se borran.</p>
+</section>
 
-<h3>Servicios de Google y Apple</h3>
+<section id="es-servicios">
+<h2>Servicios de Google y Apple</h2>
 <p>Algunas funciones del sistema de tu dispositivo pueden involucrar a Google o a Apple. Las operan esas empresas, según sus políticas de privacidad, y no se nos envía nada.</p>
 <ul>
-<li>Copia de seguridad: si está activada en los ajustes del dispositivo, Android puede guardar los datos de la app en tu cuenta de Google, y el iPhone, en iCloud.</li>
-<li>Compras: cuando una app o un artículo es de pago, el pago lo procesa Google Play o App Store. No recibimos los datos de tu tarjeta.</li>
-<li>Clasificaciones y valoraciones: algunos juegos pueden usar Game Center para las clasificaciones, y algunas apps pueden mostrar la solicitud de valoración de la tienda.</li>
+<li><b>Copia de seguridad.</b> Si está activada en los ajustes del dispositivo, Android puede guardar los datos de la app en tu cuenta de Google, y el iPhone, en iCloud.</li>
+<li><b>Compras.</b> Cuando una app o un artículo es de pago, el pago lo procesa Google Play o App Store. No recibimos los datos de tu tarjeta.</li>
+<li><b>Clasificaciones y valoraciones.</b> Algunos juegos pueden usar Game Center para las clasificaciones, y algunas apps pueden mostrar la solicitud de valoración de la tienda.</li>
 </ul>
-
-<h3>Permisos</h3>
-<p>Ninguna app pide acceso a la cámara, el micrófono, las fotos, los contactos o la ubicación. Algunos juegos usan la vibración del dispositivo. Algunas apps pueden abrir la pantalla del sistema para que añadas un evento a tu calendario; el evento solo se guarda si lo confirmas y queda en tu calendario.</p>
-
-<h3>Niños</h3>
-<p>Las apps no recopilan datos de nadie, tampoco de niños.</p>
-
-<h3>Cambios</h3>
-<p>Si esta política cambia, la nueva versión se publicará en esta página.</p>
-
-<h3 id="soporte">Soporte y contacto</h3>
-<p>Dudas, problemas o sugerencias sobre cualquier app: <a href="mailto:gustavo.cassab@icloud.com">gustavo.cassab@icloud.com</a></p>
 </section>
+
+<section id="es-permisos">
+<h2>Permisos</h2>
+<p>Ninguna app pide acceso a la cámara, el micrófono, las fotos, los contactos o la ubicación. Algunos juegos usan la vibración del dispositivo. Algunas apps pueden abrir la pantalla del sistema para que añadas un evento a tu calendario; el evento solo se guarda si lo confirmas y queda en tu calendario.</p>
+</section>
+
+<section id="es-ninos">
+<h2>Niños</h2>
+<p>Las apps no recopilan datos de nadie, tampoco de niños.</p>
+</section>
+
+<section id="es-cambios">
+<h2>Cambios en esta política</h2>
+<p>Si esta política cambia, la nueva versión se publicará en esta página.</p>
+</section>
+
+<section class="support" id="soporte">
+<h2>Soporte y contacto</h2>
+<p>Dudas, problemas o sugerencias sobre cualquier app de GC-Labs:</p>
+<a href="mailto:gustavo.cassab@icloud.com">gustavo.cassab@icloud.com</a>
+</section>
+</div>
+</article>
+
 </main>
 </body>
 </html>
